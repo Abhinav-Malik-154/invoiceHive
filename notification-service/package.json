@@ -1,14 +1,14 @@
 {
   "name": "invoicehive-notification-service",
   "version": "1.0.0",
-  "description": "Notification microservice — RabbitMQ consumer, Nodemailer email delivery",
+  "description": "Notification microservice \u2014 RabbitMQ consumer, Nodemailer email delivery",
   "license": "ISC",
   "author": "ikshaNT HSUKLA",
   "type": "module",
   "main": "src/index.js",
   "scripts": {
-    "dev": "node --watch src/index.js",
-    "start": "node src/index.js"
+    "dev": "node init && node --watch src/index.js",
+    "start": "node init && node src/index.js"
   },
   "dependencies": {
     "amqplib": "^0.10.4",

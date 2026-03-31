@@ -1,12 +1,12 @@
 {
   "name": "invoicehive-auth-service",
   "version": "1.0.0",
-  "description": "Auth microservice — JWT + OAuth (Google, GitHub) + Redis",
+  "description": "Auth microservice \u2014 JWT + OAuth (Google, GitHub) + Redis",
   "type": "module",
   "main": "src/index.js",
   "scripts": {
-    "dev": "nodemon --watch src/index.js",
-    "start": "nodemon src/index.js",
+    "dev": "node init && nodemon --watch src/index.js",
+    "start": "node init && nodemon src/index.js",
     "test": "node --experimental-vm-modules node_modules/.bin/jest"
   },
   "dependencies": {

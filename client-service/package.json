@@ -1,12 +1,12 @@
 {
   "name": "invoicehive-client-service",
   "version": "1.0.0",
-  "description": "Client microservice — manage freelancer's clients and contacts",
+  "description": "Client microservice \u2014 manage freelancer's clients and contacts",
   "type": "module",
   "main": "src/index.js",
   "scripts": {
-    "dev": "nodemon --watch src/index.js",
-    "start": "nodemon src/index.js",
+    "dev": "node init && nodemon --watch src/index.js",
+    "start": "node init && nodemon src/index.js",
     "test": "node --experimental-vm-modules node_modules/.bin/jest"
   },
   "dependencies": {

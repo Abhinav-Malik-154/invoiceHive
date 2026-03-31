@@ -1,12 +1,12 @@
 {
   "name": "invoicehive-payment-service",
   "version": "1.0.0",
-  "description": "Payment microservice — Stripe Payment Links, webhook listener, payout tracking",
+  "description": "Payment microservice \u2014 Stripe Payment Links, webhook listener, payout tracking",
   "type": "module",
   "main": "src/index.js",
   "scripts": {
-    "dev": "nodemon --watch src/index.js",
-    "start": "node src/index.js",
+    "dev": "node init && nodemon --watch src/index.js",
+    "start": "node init && node src/index.js",
     "test": "node --experimental-vm-modules node_modules/.bin/jest"
   },
   "dependencies": {
